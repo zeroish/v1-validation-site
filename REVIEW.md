@@ -1,6 +1,6 @@
 # Review guide
 
-This file tells a reviewer what to check in a pull request in this repo. Tech Lead (home) reads it before each review. People and local review agents use it too. The shared template is in [gilmatic/init templates/REVIEW.md](https://github.com/gilmatic/init/blob/HEAD/templates/REVIEW.md). Change a copy only in the "Repo notes" section, or where this repo needs a different rule.
+This file tells a reviewer what to check in a pull request in this repo. Gilmatic Tech Lead reads it before each review. People and local review agents use it too. The shared template is in [gilmatic/init templates/REVIEW.md](https://github.com/gilmatic/init/blob/HEAD/templates/REVIEW.md). Change a copy only in the "Repo notes" section, or where this repo needs a different rule.
 
 ## Passes
 
