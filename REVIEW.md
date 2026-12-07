@@ -8,7 +8,14 @@ Do these 3 passes on each pull request:
 
 1. Bugs: the change does what the PR body says. Look for broken behavior, missed edge cases and missed error paths.
 2. Security: look for a secret in the diff or in an output, injection, and new access or permissions that the ticket does not ask for.
-3. Compliance: the change matches the linked Linear ticket and the plan in the PR body. It follows `AGENTS.md`. It has no work outside the ticket.
+3. Compliance: the change matches the linked Linear ticket, and the `spec.md` and `plan.md` of that ticket in `docs/changes/<TICKET>/`. It follows `AGENTS.md`. It has no work outside the ticket and the plan.
+
+## Spec and plan PRs
+
+The [change loop](https://github.com/gilmatic/init/blob/HEAD/docs/sdlc.md) sets which PRs need a spec and a plan.
+
+- A PR that adds only a `spec.md` or a `plan.md`: post a COMMENT review with the findings. Do not approve it. Gil merges it.
+- A code PR with no `spec.md` and no `plan.md` for its ticket, in the PR or on the base branch: post REQUEST_CHANGES.
 
 ## Severity
 
